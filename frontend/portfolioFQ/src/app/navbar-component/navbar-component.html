@@ -1,9 +1,8 @@
-<nav>
-  <div>
-    @for (item of secciones; track item; let idx = $index) {
-    <a [href]="item.enlace">{{ item.nombre }}</a>
-    } @empty {
-    <a>There are no items.</a>
+<nav class="site-nav" aria-label="Navegación principal">
+  <a class="site-brand" href="#containerInicio" aria-label="Ir al inicio">FJQ</a>
+  <div class="site-nav-links">
+    @for (item of secciones; track item.enlace) {
+      <a [href]="item.enlace">{{ item.nombre }}</a>
     }
   </div>
 </nav>

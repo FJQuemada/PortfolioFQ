@@ -1,96 +1,18 @@
-<div id="containerContacto" class="flex mt-20 scroll-mt-16">
-  <svg
-    viewBox="0 0 24.00 24.00"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    class="size-13 mr-2"
-  >
-    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-    <g
-      id="SVGRepo_tracerCarrier"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    ></g>
-    <g id="SVGRepo_iconCarrier">
-      <path
-        d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7"
-        stroke="#ffffff"
-        stroke-width="1.512"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      ></path>
-      <rect
-        x="3"
-        y="5"
-        width="18"
-        height="14"
-        rx="2"
-        stroke="#ffffff"
-        stroke-width="1.512"
-        stroke-linecap="round"
-      ></rect>
-    </g>
-  </svg>
-  <h2 class="text-5xl font-thin">Contacto</h2>
-</div>
-
-<div class="mx-auto mt-14 text-center">
-  <p class="text-[18px] mt-5">
-    Actualmente estoy disponible para entrevistas y nuevos proyectos. Puedes
-    escribirme directamente o descargar mi CV actualizado.
-  </p>
-  <div
-    class="w-fit mx-auto relative flex items-center justify-center gap-2 mt-3 cursor-pointer"
-  >
-    <p
-      (click)="copiarEmail()"
-      class="text-[18px] hover:text-gray-400 duration-300 transition"
-    >
-      fjquemadavalle&#64;outlook.com
-    </p>
-    <svg
-      viewBox="0 0 24 24"
-      xmlns="http://www.w3.org/2000/svg"
-      fill="none"
-      stroke="#ffffff"
-      stroke-width="1.248"
-      stroke-linecap="round"
-      stroke-linejoin="miter"
-      class="size-5"
-    >
-      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-      <g
-        id="SVGRepo_tracerCarrier"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      ></g>
-      <g id="SVGRepo_iconCarrier">
-        <rect x="2" y="2" width="14" height="14" rx="0"></rect>
-        <polygon points="22 22 8 22 8 16 16 16 16 8 22 8 22 22"></polygon>
-      </g>
-    </svg>
+<section id="containerContacto" class="content-section contact-section scroll-mt-24" aria-labelledby="contact-title">
+  <div class="section-heading">
+    <h2 id="contact-title" class="section-title">Contacto</h2>
+  </div>
+  <p class="contact-intro">Estoy disponible para entrevistas y nuevos proyectos. Puedes escribirme o descargar mi currículum.</p>
+  <div class="contact-email">
+    <a href="mailto:fjquemadavalle@outlook.com">fjquemadavalle&#64;outlook.com</a>
+    <button type="button" class="copy-button" (click)="copiarEmail()" aria-label="Copiar correo electrónico">Copiar</button>
     @if (copiado) {
-    <p class="absolute text-green-300 -right-20 text-sm">✅Copiado</p>
+      <span class="copy-feedback" role="status">Copiado</span>
     }
   </div>
-
-  <!-- Botones -->
-  <div class="flex flex-col sm:flex-row justify-center gap-4 mt-8">
-    <!-- Mailto -->
-    <a
-      href="mailto:tuemail@gmail.com"
-      class="px-6 py-3 rounded-lg bg-[#297baa] text-white hover:bg-[#1e4b72] duration-300 transition"
-    >
-      Escríbeme
-    </a>
-
-    <!-- Descargar CV -->
-    <a
-      (click)="descargarCV()"
-      class="px-6 py-3 rounded-lg bg-[#168a4a] text-white hover:bg-[#0f6b3c] transition duration-300 hover:cursor-pointer"
-    >
-      Descargar CV
-    </a>
+  <div class="contact-actions">
+    <a class="contact-button contact-button-primary" href="mailto:fjquemadavalle@outlook.com">Escríbeme</a>
+    <a class="contact-button" href="assets/CVFranciscoJavierQuemada.pdf" download="CVFranciscoJavierQuemada.pdf">Descargar CV</a>
   </div>
-  <p class="text-[16px] mt-8 text-gray-400 mb-8">📍 Sevilla, España</p>
-</div>
+  <p class="contact-location">Sevilla, España</p>
+</section>

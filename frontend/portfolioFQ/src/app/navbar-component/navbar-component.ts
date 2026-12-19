@@ -7,12 +7,12 @@ import { Component } from '@angular/core';
   styleUrl: './navbar-component.css',
 })
 export class NavbarComponent {
-  secciones: { nombre: string; enlace: string }[] = [
+  secciones = [
     { nombre: 'Inicio', enlace: '#containerInicio' },
-    { nombre: 'Conocimientos', enlace: '#containerConocimientos' },
-    { nombre: 'Proyectos', enlace: '#containerProyectos' },
     { nombre: 'Sobre mí', enlace: '#containerSobreMi' },
+    { nombre: 'Tecnologías', enlace: '#containerConocimientos' },
     { nombre: 'Experiencia', enlace: '#containerExperiencia' },
+    { nombre: 'Proyectos', enlace: '#containerProyectos' },
     { nombre: 'Contacto', enlace: '#containerContacto' },
   ];
 }

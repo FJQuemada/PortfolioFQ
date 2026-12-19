@@ -1,0 +1,43 @@
+.contact-section {
+  border: 1px solid rgb(148 163 184 / 16%);
+  border-radius: 1rem;
+  background: rgb(15 23 42 / 38%);
+  padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+.contact-intro { max-width: 42rem; margin: 0; color: #b6c2ce; }
+.contact-email { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1.15rem; }
+.contact-email > a { color: #e0f2fe; font-size: 0.95rem; text-decoration: none; }
+.contact-email > a:hover { text-decoration: underline; }
+
+.copy-button {
+  border: 1px solid rgb(148 163 184 / 25%);
+  border-radius: 0.4rem;
+  background: transparent;
+  padding: 0.25rem 0.55rem;
+  color: #cbd5e1;
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.copy-feedback { color: #86efac; font-size: 0.8rem; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.35rem; }
+
+.contact-button {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(148 163 184 / 24%);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.85rem;
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.contact-button:hover { background: rgb(148 163 184 / 10%); }
+.contact-button-primary { border-color: #0e7490; background: #0e7490; color: white; }
+.contact-button-primary:hover { background: #0891b2; }
+.contact-location { margin: 1.25rem 0 0; color: #8998a9; font-size: 0.82rem; }

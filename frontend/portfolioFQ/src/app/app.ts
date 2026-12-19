@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { NavbarComponent } from './navbar-component/navbar-component';
 import { AboutMe } from './about-me/about-me';
 import { IntroduccionComponent } from './introduccion-component/introduccion-component';
@@ -11,7 +10,6 @@ import { ContactoComponent } from './contacto-component/contacto-component';
 @Component({
   selector: 'app-root',
   imports: [
-    RouterOutlet,
     NavbarComponent,
     AboutMe,
     IntroduccionComponent,

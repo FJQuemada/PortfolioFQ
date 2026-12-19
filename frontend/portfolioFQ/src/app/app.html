@@ -1,16 +1,12 @@
-<main>
-  <header class="w-full h-full">
-    <app-navbar-component></app-navbar-component>
-  </header>
+<header class="site-header">
+  <app-navbar-component></app-navbar-component>
+</header>
 
-  <div class="w-9/12 mx-auto">
-    <app-about-me></app-about-me>
-    <app-conocimientos-component></app-conocimientos-component>
-    <app-proyectos-component></app-proyectos-component>
-    <app-introduccion-component></app-introduccion-component>
-    <app-experiencia-component></app-experiencia-component>
-    <app-contacto-component></app-contacto-component>
-  </div>
+<main class="site-content">
+  <app-about-me></app-about-me>
+  <app-introduccion-component></app-introduccion-component>
+  <app-conocimientos-component></app-conocimientos-component>
+  <app-experiencia-component></app-experiencia-component>
+  <app-proyectos-component></app-proyectos-component>
+  <app-contacto-component></app-contacto-component>
 </main>
-
-<router-outlet />

@@ -1,0 +1,12 @@
+.about-copy {
+  max-width: 52rem;
+  color: #b6c2ce;
+}
+
+.about-copy p {
+  margin: 0 0 1rem;
+}
+
+.about-copy p:last-child {
+  margin-bottom: 0;
+}

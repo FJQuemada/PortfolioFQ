@@ -1,0 +1,46 @@
+.experience-timeline::before {
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, rgb(125 211 252 / 70%), rgb(148 163 184 / 25%));
+  content: "";
+}
+
+.experience-marker {
+  position: absolute;
+  top: 0.35rem;
+  left: -2.04rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 2px solid #7dd3fc;
+  border-radius: 9999px;
+  background: #172235;
+  box-shadow: 0 0 0 4px rgb(125 211 252 / 10%);
+}
+
+.experience-card {
+  border: 1px solid rgb(148 163 184 / 16%);
+  border-radius: 1rem;
+  background: rgb(15 23 42 / 42%);
+  padding: 1.25rem 1.5rem;
+  backdrop-filter: blur(12px);
+}
+
+.experience-current {
+  border: 1px solid rgb(125 211 252 / 40%);
+  border-radius: 9999px;
+  background: rgb(14 116 144 / 20%);
+  padding: 0.3rem 0.7rem;
+  color: #bae6fd;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 640px) {
+  .experience-card {
+    padding: 1rem;
+  }
+}

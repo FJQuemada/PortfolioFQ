@@ -1,17 +1,175 @@
+.hero-section {
+  display: grid;
+  min-height: min(42rem, calc(100svh - 3.75rem));
+  grid-template-columns: minmax(0, 1.2fr) minmax(15rem, 0.8fr);
+  align-items: center;
+  gap: 3rem;
+  padding-block: 4.5rem;
+}
+
+.hero-copy {
+  max-width: 42rem;
+}
+
+.hero-eyebrow {
+  margin: 0 0 0.8rem;
+  color: #7dd3fc;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero-title-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.hero-copy h1 {
+  max-width: 12ch;
+  margin: 0;
+  color: #f8fafc;
+  font-size: clamp(2.3rem, 5vw, 3.65rem);
+  font-weight: 650;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+}
+
+.hero-role {
+  margin: 1.1rem 0 0;
+  color: #cbd5e1;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+
+.hero-summary {
+  max-width: 38rem;
+  margin: 1rem 0 0;
+  color: #9caaba;
+  font-size: 1rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.hero-actions a {
+  display: inline-flex;
+  min-height: 2.65rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(148 163 184 / 25%);
+  border-radius: 0.55rem;
+  padding: 0.55rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 550;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+.primary-link {
+  background: #0e7490;
+  border-color: #0e7490 !important;
+  color: white;
+}
+
+.primary-link:hover {
+  background: #0891b2;
+}
+
+.secondary-link {
+  color: #e2e8f0;
+}
+
+.secondary-link:hover {
+  background: rgb(148 163 184 / 12%);
+}
+
+.redes {
+  display: flex;
+  gap: 0.85rem;
+  margin-top: 1.6rem;
+}
+
+.redes a {
+  display: grid;
+  width: 2.2rem;
+  height: 2.2rem;
+  place-items: center;
+  color: #aab8c7;
+}
+
 .redes svg {
-  fill: #f8f3fa;
-  transition: 0.3s ease;
-  width: 40px;
+  width: 1.35rem;
+  fill: currentColor;
+  transition: color 160ms ease;
 }
 
-.redes svg:hover {
-  cursor: pointer;
+.redes a:hover {
+  color: #7dd3fc;
 }
 
-#linkedin:hover {
-  fill: #0077b5;
+.hero-visual {
+  display: flex;
+  min-width: 0;
+  min-height: 18rem;
+  align-items: center;
+  justify-content: flex-end;
 }
 
-#github:hover {
-  fill: #6e5494;
+.hero-avatar {
+  flex: 0 0 auto;
+  width: clamp(5rem, 9vw, 6.5rem);
+  aspect-ratio: 1;
+  border: 4px solid rgb(226 232 240 / 80%);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 25%);
+}
+
+.hero-illustration {
+  width: min(100%, 22rem);
+  min-width: 0;
+  max-height: 22rem;
+  border-radius: 1.5rem;
+  object-fit: contain;
+  mix-blend-mode: screen;
+}
+
+@media (max-width: 700px) {
+  .hero-section {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding-block: 4rem 2rem;
+  }
+
+  .hero-copy h1 {
+    max-width: 12ch;
+    font-size: clamp(2.15rem, 10vw, 3rem);
+  }
+
+  .hero-title-row {
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .hero-visual {
+    min-height: 0;
+    justify-content: flex-end;
+    padding-block: 1rem;
+  }
+
+  .hero-illustration {
+    display: none;
+  }
+
+  .hero-title-row .hero-avatar {
+    width: clamp(3.75rem, 18vw, 5rem);
+  }
 }
